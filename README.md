@@ -3,10 +3,10 @@
 NRTL-SAC (Nonrandom Two-Liquid Segment Activity Coefficient) is a model for calculating activity coefficients in nonideal liquid mixtures. This notebook uses it to predict the saturation mole fraction of a crystalline nonelectrolyte in pure solvents and in blends of two solvents.
 
 ## Papers 
-Chen, C.-C., & Crafts, P. A. (2006). Correlation and prediction of drug molecule solubility with the NRTL-SAC model. Computer-Aided Chemical Engineering, 21, 859–864. doi.org
-Sheikholeslamzadeh, E.; Rohani, S. Solubility Prediction of Pharmaceutical and Chemical Compounds in Pure and Mixed Solvents Using Predictive Models. Ind. Eng. Chem. Res. 2012, 51 (1), 464–473.
-Islam, M. R.; Chen, C.-C. COSMO-SAC Sigma Profile Generation with Conceptual Segment Concept. Ind. Eng. Chem. Res. 2015, 54 (16), 4441–4454. DOI: 10.1021/ie503829b (published online November 25, 2014)
-ACS: Chen, C.-C.; Song, Y. Solubility Modeling with a Nonrandom Two-Liquid Segment Activity Coefficient Model. Ind. Eng. Chem. Res. 2004, 43 (26), 8354–8362. https://doi.org/10.1021/ie049463u
+- Chen, C.-C., & Crafts, P. A. (2006). Correlation and prediction of drug molecule solubility with the NRTL-SAC model. Computer-Aided Chemical Engineering, 21, 859–864. doi.org
+- Sheikholeslamzadeh, E.; Rohani, S. Solubility Prediction of Pharmaceutical and Chemical Compounds in Pure and Mixed Solvents Using Predictive Models. Ind. Eng. Chem. Res. 2012, 51 (1), 464–473.
+- Islam, M. R.; Chen, C.-C. COSMO-SAC Sigma Profile Generation with Conceptual Segment Concept. Ind. Eng. Chem. Res. 2015, 54 (16), 4441–4454. DOI: 10.1021/ie503829b (published online November 25, 2014)
+- ACS: Chen, C.-C.; Song, Y. Solubility Modeling with a Nonrandom Two-Liquid Segment Activity Coefficient Model. Ind. Eng. Chem. Res. 2004, 43 (26), 8354–8362. https://doi.org/10.1021/ie049463u
 
 
 
