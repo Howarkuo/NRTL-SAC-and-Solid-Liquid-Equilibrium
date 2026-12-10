@@ -1,5 +1,15 @@
 # CHEMENG 141 x NRTL-SAC and Multiokle Solid–Liquid Equilibrium
 
+## Building Thermodynamic Model
+1. **Define Target, system , Boundary** : phase equilibria (like vapor-liquid or liquid-liquid splits), enthalpy/entropy changes, reaction equilibria, or pure-component properties? Decide whether you are analyzing a closed system or a control volume, and identify key mass, heat, and work interactions. Note temperature, pressure, and composition ranges, **is it  near critical points or high pressures?**
+2. **Classify Species and Phases**:  Group components as gases, non-polar hydrocarbons, polar/associating liquids (like water or alcohols), electrolytes, or polymers. Anticipate phase behavior: Check if multiple liquid phases, gas solubilities, or solids might form
+3.  Pick a Model Family: Equations of state (e.g., **Peng-Robinson, SR**K): Good starting point for light gases, hydrocarbons, high pressures, and near-critical conditions.**Activity coefficient models (e.g., NRTL, UNIQUAC, UNIFAC)**: Common for non-ideal polar liquids at low to moderate pressures, especially when liquid-liquid equilibrium matters.Specialized models: Look at electrolyte packages** (like eNRTL) for ions, PC-SAFT or SAFT** for polymers/associating fluids, or dedicated steam/reference tables when applicable
+4.  Check Parameters and Simplify: Verify interaction data: Check if binary interaction parameters exist for critical pairs—especially key splits in distillation or flash calculations. Use predictive options (like UNIFAC) if parameters are missing.
+Make clean assumptions: Start simple (such as **steady state, ideal behavior, or negligible heat loss**) and add complexity only when needed
+5. Run sanity checks: Compare outputs against experimental data, steam/reference tables, or physical intuition (like phase splits, signs of heat/work, and limiting behavior).
+Iterate: Refine parameters, swap models, or tighten assumptions if predictions fall short.
+
+
 NRTL-SAC (Nonrandom Two-Liquid Segment Activity Coefficient) is a model for calculating activity coefficients in nonideal liquid mixtures. This notebook uses it to predict the saturation mole fraction of a crystalline nonelectrolyte in pure solvents and in blends of two solvents.
 
 ## Papers 
