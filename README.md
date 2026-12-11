@@ -149,6 +149,8 @@ $$\boxed{x_s\gamma_s=K_{\mathrm{sp}}(T)}$$
 | Crystallization kinetics | No |
 
 ### 1.2 Draw the system boundary
+<img width="636" height="489" alt="Screenshot 2026-12-10 at 2 23 32 PM" src="https://github.com/user-attachments/assets/e6c8a5c8-24c8-4605-8d5a-0c0b9efa0672" />
+
 
 The model represents an equilibrium solid–liquid system (API + Solvent, with possible heat exchange) rather than a continuous-flow process.
 
@@ -165,7 +167,7 @@ The model represents an equilibrium solid–liquid system (API + Solvent, with p
 | Time dependence | None |
 | Equilibrium condition | Equal API chemical potential in both phases |
 
-Although the system may exchange heat to maintain a constant temperature, the notebook does not solve an energy balance.
+**Although the system may exchange heat to maintain a constant temperature, the notebook does not solve an energy balance.**
 
 ### 1.3 Pin down operating ranges
 
@@ -273,6 +275,9 @@ These results indicate that the mathematical equilibrium equation may have multi
 | eNRTL | Electrolyte activity coefficient | Ionization, salts and electrolyte solutions | High when ionic species are present |
 
 ### 3.2 Why NRTL-SAC is selected
+
+<img width="1115" height="708" alt="Screenshot 2026-12-10 at 4 14 47 PM" src="https://github.com/user-attachments/assets/81cbfaad-9f2c-4de7-a399-053c5d4a1d05" />
+
 
 The principal challenge in pharmaceutical solvent screening is the limited availability of experimental solubility data and binary interaction parameters.
 
@@ -405,11 +410,14 @@ Major discrepancies include:
 | Ethylene glycol | $Z$ | 0.338 | 0.852 |
 | Isopropanol | $Z$ | 0.353 | 0.636 |
 
-The different solvent descriptors could significantly affect activity coefficients and predicted solubility. However, updated parameters should not be substituted independently without checking their compatibility with the segment interaction matrix and API calibration parameters.
+The different solvent descriptors could significantly affect activity coefficients and predicted solubility. However, updated parameters should not be substituted independently without checking their compatibility with the segment rix and API calibration parameters.
 
 #### C. Interaction parameter matrix
 
-The main code uses the directional NRTL-SAC segment interaction matrix (rows and columns correspond to the conceptual segments; the matrix is not symmetric):
+<img width="832" height="701" alt="Screenshot 2026-12-10 at 4 15 49 PM" src="https://github.com/user-attachments/assets/b60e698d-f229-4951-a4c3-caa3c9eb2ef8" />
+
+
+The main code uses the directional NRTL-SAC segment rix (rows and columns correspond to the conceptual segments; the matrix is not symmetric):
 
 
 $$\tau = \begin{bmatrix} 0 & 1.643 & 1.643 & 6.547 \\ 1.834 & 0 & 0 & -2.000 \\ 1.834 & 0 & 0 & 2.000 \\ 10.949 & 1.787 & 1.787 & 0 \end{bmatrix}$$
@@ -430,7 +438,7 @@ self.G_tau = self.G * self.tau
 
 ```
 
-A major inconsistency in the notebook architecture is that Section 7 uses a different interaction matrix from the main model. Ideally, the code should maintain one internally consistent, appropriately sourced set of:
+A major inconsistency in the notebook architecture is that Section 7 uses a different rix from the main model. Ideally, the code should maintain one internally consistent, appropriately sourced set of:
 
 * API molecular descriptors.
 * Solvent molecular descriptors.
